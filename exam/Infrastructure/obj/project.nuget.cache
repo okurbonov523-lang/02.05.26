@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "dgSpecHash": "7ydYmwk6xlU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\murod\\Desktop\\exam.02.05.2026\\exam\\Infrastructure\\Infrastructure.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\murod\\.nuget\\packages\\dapper\\2.0.78\\dapper.2.0.78.nupkg.sha512",
+    "C:\\Users\\murod\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.0\\microsoft.extensions.dependencyinjection.abstractions.10.0.0.nupkg.sha512",
+    "C:\\Users\\murod\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.0\\microsoft.extensions.logging.abstractions.10.0.0.nupkg.sha512",
+    "C:\\Users\\murod\\.nuget\\packages\\npgsql\\10.0.2\\npgsql.10.0.2.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1603",
+      "level": "Warning",
+      "message": "Infrastructure зависит от Dapper (>= 2.0.72), но версия Dapper 2.0.72 не найдена. Использовалась версия Dapper 2.0.78.",
+      "projectPath": "C:\\Users\\murod\\Desktop\\exam.02.05.2026\\exam\\Infrastructure\\Infrastructure.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\murod\\Desktop\\exam.02.05.2026\\exam\\Infrastructure\\Infrastructure.csproj",
+      "libraryId": "Dapper",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}
